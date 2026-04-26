@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | My Personal Website</title>
+    <link rel="stylesheet" href="home.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Navigation Bar with Hover Effect -->
+      <nav class="navbar">
+        <div class="logo">✨ MyWebsite</div>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hero Section -->
+      <header class="hero">
+        <div class="hero-content">
+          <h1>Welcome to My <span class="highlight">Website</span></h1>
+          <h2>Student | Developer | Creator</h2>
+          <h3>Building amazing web experiences</h3>
+          <p>
+            This website demonstrates mastery of HTML and CSS including layouts,
+            forms, media, and responsive design.
+          </p>
+          <a href="#features" class="btn-primary">Explore More ↓</a>
+        </div>
+        <div class="hero-image">
+          <img src="https://picsum.photos/id/100/500/350" alt="Hero image" />
+        </div>
+      </header>
+
+      <!-- Features Section using CSS Grid -->
+      <section id="features" class="features-section">
+        <h2 class="section-title">📌 What You'll Find Here</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <img src="https://picsum.photos/id/26/300/180" alt="About" />
+            <h3>About Me</h3>
+            <p>Learn about my background, skills, and interests.</p>
+            <a href="about.html">Read More →</a>
+          </div>
+          <div class="feature-card">
+            <img src="https://picsum.photos/id/0/300/180" alt="Resume" />
+            <h3>My Resume</h3>
+            <p>View my education, work experience, and achievements.</p>
+            <a href="resume.html">View Resume →</a>
+          </div>
+          <div class="feature-card">
+            <img src="https://picsum.photos/id/1/300/180" alt="Portfolio" />
+            <h3>Portfolio</h3>
+            <p>Check out my projects and completed work.</p>
+            <a href="portfolio.html">See Projects →</a>
+          </div>
+          <div class="feature-card">
+            <img src="https://picsum.photos/id/20/300/180" alt="Contact" />
+            <h3>Contact Me</h3>
+            <p>Get in touch for collaborations or inquiries.</p>
+            <a href="contact.html">Contact →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table Section -->
+      <section class="info-table">
+        <h2 class="section-title">📊 Quick Information</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Page</th>
+                <th>Content Type</th>
+                <th>Key Features</th>
+                <th>Last Updated</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Home</td>
+                <td>Overview</td>
+                <td>Hero, Grid Cards</td>
+                <td>2025</td>
+              </tr>
+              <tr>
+                <td>About</td>
+                <td>Personal Info</td>
+                <td>Bio, Skills List</td>
+                <td>2025</td>
+              </tr>
+              <tr>
+                <td>Contact</td>
+                <td>Form + Map</td>
+                <td>Contact Form, Google Map</td>
+                <td>2025</td>
+              </tr>
+              <tr>
+                <td>Resume</td>
+                <td>CV</td>
+                <td>Table, Lists, Experience</td>
+                <td>2025</td>
+              </tr>
+              <tr>
+                <td>Portfolio</td>
+                <td>Projects</td>
+                <td>Grid Gallery, Video</td>
+                <td>2025</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Ordered & Unordered Lists -->
+      <section class="lists-section">
+        <h2 class="section-title">📝 Site Highlights</h2>
+        <div class="lists-container">
+          <div class="list-box">
+            <h3>✨ Top Features (Ordered)</h3>
+            <ol>
+              <li>Fully responsive design</li>
+              <li>CSS Grid & Flexbox layouts</li>
+              <li>Interactive navigation with hover effects</li>
+              <li>Embedded Google Map</li>
+              <li>Video & Audio elements</li>
+            </ol>
+          </div>
+          <div class="list-box">
+            <h3>🎯 Technologies Used (Unordered)</h3>
+            <ul>
+              <li>HTML5 Semantic Elements</li>
+              <li>CSS3 (Flexbox, Grid, Animations)</li>
+              <li>Google Fonts</li>
+              <li>Responsive Media Queries</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Form -->
+      <section class="form-section">
+        <h2 class="section-title">📬 Subscribe to Newsletter</h2>
+        <form action="#" class="newsletter-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+          <select>
+            <option>I'm interested in...</option>
+            <option>Web Development</option>
+            <option>Design</option>
+            <option>Both</option>
+          </select>
+          <button type="submit">Subscribe →</button>
+        </form>
+      </section>
+
+      <!-- Embedded Media -->
+      <section class="media-section">
+        <h2 class="section-title">🎥 Media Gallery</h2>
+        <div class="media-grid">
+          <div class="media-card">
+            <h3>📍 My Location (Google Map)</h3>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255128.274189654!2d29.9874501513672!3d-1.9441141999999982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca4258ed8e797%3A0xf93e56b0b2be5f07!2sKigali%2C%20Rwanda!5e0!3m2!1sen!2s!4v1710000000000"
+              width="100%"
+              height="200"
+              style="border: 0"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="media-card">
+            <h3>🎬 Welcome Video</h3>
+            <video controls width="100%">
+              <source
+                src="https://www.w3schools.com/html/mov_bbb.mp4"
+                type="video/mp4"
+              />
+              Your browser doesn't support video.
+            </video>
+          </div>
+          <div class="media-card">
+            <h3>🎧 Background Music</h3>
+            <audio controls>
+              <source
+                src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                type="audio/mpeg"
+              />
+            </audio>
+            <p>Relaxing study music</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer with Links -->
+      <footer class="footer">
+        <p>
+          © 2025 My Personal Website | <a href="index.html">Home</a> |
+          <a href="about.html">About</a> | <a href="contact.html">Contact</a> |
+          <a href="resume.html">Resume</a> |
+          <a href="portfolio.html">Portfolio</a> |
+          <a href="https://github.com" target="_blank">External: GitHub</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #e8f0fe;
+    color: #2d3436;
+}
+
+.contact-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c3e66;
+    padding: 15px 30px;
+    border-radius: 50px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 30px;
+    transition: all 0.3s;
+}
+
+.nav-links a:hover {
+    background: #ff6b6b;
+    transform: translateY(-2px);
+}
+
+.nav-links a.active {
+    background: #ff6b6b;
+}
+
+/* Page Header */
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a5a);
+    border-radius: 40px;
+    color: white;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Contact Grid */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.form-container, .info-container {
+    background: white;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.form-container h3, .info-container h3 {
+    color: #2c3e66;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* Form Styling */
+.contact-form .form-group {
+    margin-bottom: 18px;
+}
+
+.contact-form input, 
+.contact-form select, 
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e0e0e0;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #ff6b6b;
+}
+
+.contact-form textarea {
+    border-radius: 20px;
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #ff6b6b;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.submit-btn:hover {
+    background: #ee5a5a;
+    transform: translateY(-2px);
+}
+
+/* Contact Details */
+.contact-details, .social-links {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.contact-details li, .social-links li {
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.social-links a {
+    color: #ff6b6b;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* Hours Table */
+.hours-section {
+    background: white;
+    padding: 30px;
+    border-radius: 30px;
+    margin-bottom: 40px;
+}
+
+.hours-section h3 {
+    color: #2c3e66;
+    margin-bottom: 20px;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hours-table th, .hours-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.hours-table th {
+    background: #2c3e66;
+    color: white;
+}
+
+/* Media Section */
+.contact-media {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.media-block {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.media-block h3 {
+    color: #2c3e66;
+    margin-bottom: 15px;
+}
+
+.back-home {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.back-home a {
+    color: #ff6b6b;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #2c3e66;
+    color: white;
+    border-radius: 30px;
+    margin-top: 40px;
+}
+
+.footer a {
+    color: #ff6b6b;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}

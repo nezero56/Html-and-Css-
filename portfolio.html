@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | My Projects</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="portfolio-wrapper">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">✨ MyWebsite</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+            </ul>
+        </nav>
+
+        <header class="portfolio-header">
+            <h1>My Portfolio</h1>
+            <h2>Check out my recent work</h2>
+            <h3>Websites, Projects & Creative Work</h3>
+            <p>Here are some projects I've built during my learning journey.</p>
+        </header>
+
+        <!-- Projects Grid (CSS Grid) -->
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://picsum.photos/id/13/400/250" alt="Project 1">
+                <h3>Project 1: E-commerce Site</h3>
+                <p>A fully responsive online store with product cards and cart functionality.</p>
+                <a href="#">View Project →</a>
+            </div>
+            <div class="project-card">
+                <img src="https://picsum.photos/id/26/400/250" alt="Project 2">
+                <h3>Project 2: Blog Platform</h3>
+                <p>A clean blog layout with articles, images, and comments section.</p>
+                <a href="#">View Project →</a>
+            </div>
+            <div class="project-card">
+                <img src="https://picsum.photos/id/30/400/250" alt="Project 3">
+                <h3>Project 3: Weather App</h3>
+                <p>JavaScript app that fetches real-time weather data.</p>
+                <a href="#">View Project →</a>
+            </div>
+            <div class="project-card">
+                <img src="https://picsum.photos/id/20/400/250" alt="Project 4">
+                <h3>Project 4: Portfolio Website</h3>
+                <p>This very website! Built with HTML, CSS, and responsive design.</p>
+                <a href="#">View Project →</a>
+            </div>
+            <div class="project-card">
+                <img src="https://picsum.photos/id/29/400/250" alt="Project 5">
+                <h3>Project 5: Restaurant Menu</h3>
+                <p>Interactive menu with filtering and hover effects.</p>
+                <a href="#">View Project →</a>
+            </div>
+            <div class="project-card">
+                <img src="https://picsum.photos/id/96/400/250" alt="Project 6">
+                <h3>Project 6: To-Do List App</h3>
+                <p>Task manager with local storage and dark mode.</p>
+                <a href="#">View Project →</a>
+            </div>
+        </div>
+
+        <!-- Project Stats Table -->
+        <section class="stats">
+            <h3>📊 Project Statistics</h3>
+            <table class="stats-table">
+                <thead>
+                    <tr><th>Project Type</th><th>Completed</th><th>In Progress</th><th>Planned</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Websites</td><td>8</td><td>2</td><td>3</td></tr>
+                    <tr><td>Apps</td><td>3</td><td>1</td><td>2</td></tr>
+                    <tr><td>Designs</td><td>5</td><td>0</td><td>4</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Lists: Tech Stack & Future Goals -->
+        <div class="tech-lists">
+            <div class="list-item">
+                <h3>🛠️ Tech Stack Used (Ordered by frequency)</h3>
+                <ol>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>React</li>
+                    <li>Node.js</li>
+                </ol>
+            </div>
+            <div class="list-item">
+                <h3>🎯 Future Project Ideas (Unordered)</h3>
+                <ul>
+                    <li>Travel Booking Platform</li>
+                    <li>Fitness Tracker App</li>
+                    <li>E-learning Dashboard</li>
+                    <li>Chat Application</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Video Demo & Audio -->
+        <section class="demo-media">
+            <div class="demo-video">
+                <h3>🎥 Project Demo Video</h3>
+                <video controls width="100%">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="demo-audio">
+                <h3>🎧 Portfolio Walkthrough (Audio)</h3>
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+
+        <!-- Embedded Map - Work Studio -->
+        <section class="studio-map">
+            <h3>📍 My Studio Location (Google Map)</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255128.274189654!2d29.9874501513672!3d-1.9441141999999982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca4258ed8e797%3A0xf93e56b0b2be5f07!2sKigali%2C%20Rwanda!5e0!3m2!1sen!2s!4v1710000000000" width="100%" height="250" style="border:0;" allowfullscreen></iframe>
+        </section>
+
+        <div class="back-home">
+            <a href="index.html">← Back to Home Page</a>
+        </div>
+
+        <footer class="footer">
+            <p>© 2025 My Personal Website | <a href="index.html">Home</a> | <a href="contact.html">Contact</a> | <a href="https://github.com" target="_blank">External: GitHub Portfolio</a></p>
+        </footer>
+    </div>
+</body>
+</html>
